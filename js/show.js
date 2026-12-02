@@ -28,7 +28,9 @@ export function openBig(phrases) {
     slide.className = 'big-slide';
     slide.innerHTML =
       '<div class="script"></div><div class="latin"></div><div class="en"></div>';
-    slide.querySelector('.script').textContent = c.script;
+    const script = slide.querySelector('.script');
+    script.textContent = c.script;
+    script.setAttribute('dir', hostData().dir || 'ltr');
 
     const latin = slide.querySelector('.latin');
     latin.textContent = c.latin;

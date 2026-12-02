@@ -9,7 +9,7 @@ En frasapp för resande, byggd för att **visas upp**: användaren läser uttale
 personen framför läser skriften på sitt eget språk. Därför är värdlandets skrift
 alltid synlig i listan och kan förstoras till helskärm.
 
-Värdländer: thailändska, japanska, vietnamesiska, kinesiska (förenklad). Inget i
+Värdländer: thailändska, japanska, vietnamesiska, kinesiska (förenklad), arabiska (MSA). Inget i
 koden är bundet till ett visst språk — allt språkspecifikt bor i `i18n/host.<code>.js`.
 
 Ingen app-server, ingen databas, ingen container — statiska filer som GitHub Pages
@@ -39,6 +39,7 @@ js/ui.js                 applyUi(), språkmeny, info-sheet
 js/show.js               helskärm, flermarkering, långtryck
 i18n/host.th.js          thailändska     i18n/host.ja.js  japanska
 i18n/host.vi.js          vietnamesiska   i18n/host.zh.js  kinesiska (förenklad)
+i18n/host.ar.js          arabiska (RTL)
 i18n/guest.sv.js         gästspråk svenska (UI + betydelser)
 i18n/guest.en.js         gästspråk engelska
 sw.js                    service worker: precache + stale-while-revalidate
@@ -72,7 +73,10 @@ Regler:
   ägg-växlaren; är `latin` tom göms uttalsraden. Bygg aldrig in antaganden om att
   ett fält finns.
 - **CJK-typsnitt hämtas aldrig** — de ligger i systemet (Hiragino/PingFang/Noto).
-  Vietnamesiska har egna woff2 i `fonts/` eftersom Outfit saknar dess diakriter.
+  Vietnamesiska och arabiska har egna woff2 i `fonts/` eftersom Outfit saknar deras tecken.
+- **RTL: `dir` sätts per element, inte globalt.** `applyCardText()` och `openBig()` sätter
+  `dir` från `hostData().dir` (default `ltr`). Sätt det aldrig på `<html>` — appens
+  chrome (flikar, knappar) ska förbli vänster-till-höger även för arabiska.
 - `applyCardText()` i `render.js` är den enda platsen som skriver text i ett kort —
 `build()` och `refresh()` använder båda den, så de kan inte glida isär.
 

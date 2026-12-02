@@ -7,7 +7,8 @@ synlig i listan och kan förstoras till helskärm.
 Appen är statisk — ingen build, inga tredjepartsberoenden — och publiceras på
 **GitHub Pages**: <https://sndvll.github.io/phrases/>. Den fungerar helt offline.
 
-**Resmål i dag:** thailändska, japanska, vietnamesiska och kinesiska (förenklad).
+**Resmål i dag:** thailändska, japanska, vietnamesiska, kinesiska (förenklad) och
+arabiska (modern standard, höger-till-vänster).
 Fler värdländer läggs till som egna filer (se [Två språkaxlar](#två-språkaxlar)) —
 inget i koden är bundet till ett visst språk.
 
@@ -42,7 +43,7 @@ kategori du stod på:
 | **Värd** | Språket i landet du är i — skrift + uttal | `i18n/host.<code>.js` |
 | **Gäst** | Ditt eget språk: UI, flikar, knappar och frasbetydelser | `i18n/guest.<code>.js` |
 
-Värdar: `host.th.js`, `host.ja.js`, `host.vi.js`, `host.zh.js`.
+Värdar: `host.th.js`, `host.ja.js`, `host.vi.js`, `host.zh.js`, `host.ar.js`.
 Gäster: `guest.sv.js`, `guest.en.js`.
 
 Båda väljs i språkmenyn (jordgloben) och sparas i `localStorage`.
@@ -62,7 +63,8 @@ Fälten är valfria där språket inte har företeelsen:
 | `parts` | Könsbunden artighetsändelse. **Saknas** → Man/Kvinna-knappen göms | thai har, japanska/kinesiska har inte |
 | `egg` per fras | Två **kompletta** fraser (med/utan ägg). Saknas → ägg-växlaren göms | alla fyra värdarna |
 | `latin` | Uttal. **Tom sträng** → uttalsraden göms | vietnamesiska (skriften är redan latin) |
-| `font` | Typsnittsstack för skriften | thai: Noto Sans Thai, ja/zh: system-CJK |
+| `font` | Typsnittsstack för skriften | thai: Noto Sans Thai, ja/zh: system-CJK, ar: Noto Sans Arabic |
+| `dir` | Textriktning. **Saknas** → vänster-till-höger | arabiska: `rtl` |
 
 **Kategorier och fraser är per värd.** Varje host-fil bestämmer själv vilka flikar som
 finns och vilka fraser som ingår — thai har 79 fraser och sju flikar, de andra 70 och
@@ -119,6 +121,7 @@ phrases/
 │   ├── host.ja.js   japanska
 │   ├── host.vi.js   vietnamesiska
 │   ├── host.zh.js   kinesiska (förenklad)
+│   ├── host.ar.js   arabiska (MSA, RTL)
 │   ├── guest.sv.js  gästspråk: svenska
 │   └── guest.en.js  gästspråk: engelska
 ├── sw.js            service worker, precache av app-skalet

@@ -15,7 +15,11 @@ let navTimer = 0;
 export function applyCardText(card, phrase) {
   const c = compose(phrase);
   card.querySelector('.label').textContent = labelOf(phrase);
-  card.querySelector('.script').textContent = c.script;
+
+  const script = card.querySelector('.script');
+  script.textContent = c.script;
+  // Right-to-left destinations need bidi layout, not just right alignment.
+  script.setAttribute('dir', hostData().dir || 'ltr');
 
   const latin = card.querySelector('.latin');
   latin.textContent = c.latin;
