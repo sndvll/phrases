@@ -92,7 +92,9 @@ function fitSlides() {
       else hi = mid;
     }
 
-    script.style.fontSize = lo.toFixed(1) + 'px';
+    // The search converges to the exact threshold; rounding up one tenth of a
+    // pixel can push the text back over it, so keep a 2% margin.
+    script.style.fontSize = (lo * 0.98).toFixed(1) + 'px';
   });
 }
 
