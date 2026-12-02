@@ -82,6 +82,7 @@ window.LOCALES.sv = {
     veryspicy: 'Mycket starkt',
     vegetarian: 'Vegetariskt',
     vegan: 'Veganskt',
+    veganexplain: 'Inget ägg, kött, fisk, kyckling',
     nofishsauce: 'Ingen fisksås',
     nomeat: 'Inget kött',
     nopork: 'Ingen fläsk',

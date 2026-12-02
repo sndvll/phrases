@@ -58,6 +58,7 @@ window.HOSTS.vi = {
       egg: { scriptOn: 'Tôi ăn chay, ăn trứng được', scriptOff: 'Tôi ăn chay, không ăn trứng',
              latinOn: '', latinOff: '' } },
     { id: 'vegan', cat: 'spice', script: 'Tôi ăn thuần chay', latin: '' },
+    { id: 'veganexplain', cat: 'spice', script: 'Tôi không ăn trứng, thịt, cá và thịt gà', latin: '' },
     { id: 'nomeat', cat: 'spice', script: 'Không thịt', latin: '' },
     { id: 'nopork', cat: 'spice', script: 'Không thịt heo', latin: '' },
     { id: 'nomsg', cat: 'spice', script: 'Không bột ngọt', latin: '' },

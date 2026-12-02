@@ -56,6 +56,7 @@ window.HOSTS.zh = {
       egg: { scriptOn: '我吃素，可以放鸡蛋', scriptOff: '我吃素，不要鸡蛋',
              latinOn: 'Wǒ chī sù, kěyǐ fàng jīdàn', latinOff: 'Wǒ chī sù, bù yào jīdàn' } },
     { id: 'vegan', cat: 'spice', script: '我吃全素', latin: 'Wǒ chī quán sù' },
+    { id: 'veganexplain', cat: 'spice', script: '我不吃鸡蛋、肉、鱼和鸡肉', latin: 'Wǒ bù chī jīdàn, ròu, yú hé jīròu' },
     { id: 'nomeat', cat: 'spice', script: '不要肉', latin: 'Bù yào ròu' },
     { id: 'nopork', cat: 'spice', script: '不要猪肉', latin: 'Bù yào zhūròu' },
     { id: 'nomsg', cat: 'spice', script: '不要味精', latin: 'Bù yào wèijīng' },

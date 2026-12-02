@@ -63,6 +63,7 @@ window.HOSTS.ar = {
       egg: { scriptOn: 'أنا نباتي، البيض مناسب', scriptOff: 'أنا نباتي، بدون بيض',
              latinOn: 'Ana nabati, al-bayd munasib', latinOff: 'Ana nabati, bidun bayd' } },
     { id: 'vegan', cat: 'spice', script: 'نباتي صرف', latin: 'Nabati sirf' },
+    { id: 'veganexplain', cat: 'spice', script: 'لا آكل البيض واللحم والسمك والدجاج', latin: 'La akul al-bayd wa al-lahm wa al-samak wa al-dajaj' },
     { id: 'nomeat', cat: 'spice', script: 'بدون لحم', latin: 'Bidun lahm' },
     { id: 'nopork', cat: 'spice', script: 'بدون لحم خنزير', latin: 'Bidun lahm khinzir' },
     { id: 'nomsg', cat: 'spice', script: 'بدون غلوتامات', latin: 'Bidun glutamat' },

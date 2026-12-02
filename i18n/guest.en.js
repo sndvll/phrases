@@ -77,6 +77,7 @@ window.LOCALES.en = {
     veryspicy: 'Very spicy',
     vegetarian: 'Vegetarian',
     vegan: 'Vegan',
+    veganexplain: 'No egg, meat, fish or chicken',
     nofishsauce: 'No fish sauce',
     nomeat: 'No meat',
     nopork: 'No pork',

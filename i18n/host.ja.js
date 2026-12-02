@@ -59,6 +59,7 @@ window.HOSTS.ja = {
       egg: { scriptOn: 'ベジタリアンです。卵は大丈夫です', scriptOff: 'ベジタリアンです。卵は抜きでお願いします',
              latinOn: 'Bejitarian desu. Tamago wa daijōbu desu', latinOff: 'Bejitarian desu. Tamago wa nuki de onegai shimasu' } },
     { id: 'vegan', cat: 'spice', script: 'ヴィーガンです', latin: 'Vīgan desu' },
+    { id: 'veganexplain', cat: 'spice', script: '卵、肉、魚、鶏肉は食べません', latin: 'Tamago, niku, sakana, toriniku wa tabemasen' },
     { id: 'nomeat', cat: 'spice', script: '肉なしでお願いします', latin: 'Niku nashi de onegai shimasu' },
     { id: 'nopork', cat: 'spice', script: '豚肉なしでお願いします', latin: 'Butaniku nashi de onegai shimasu' },
     { id: 'nomsg', cat: 'spice', script: 'うま味調味料なしでお願いします', latin: 'Umami chōmiryō nashi de onegai shimasu' },

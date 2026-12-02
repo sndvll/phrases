@@ -69,6 +69,7 @@ window.HOSTS.th = {
       egg: { scriptOn: 'มังสวิรัติใส่ไข่ได้{p}', scriptOff: 'มังสวิรัติไม่ใส่ไข่{p}',
              latinOn: 'Mang sa wi rat sai khai dai {p}', latinOff: 'Mang sa wi rat mai sai khai {p}' } },
     { id: 'vegan', cat: 'spice', script: 'เจ{p}', latin: 'Je {p}' },
+    { id: 'veganexplain', cat: 'spice', script: 'ไม่ใส่ไข่ ไม่ใส่เนื้อ ไม่ใส่ปลา ไม่ใส่ไก่{p}', latin: 'Mai sai khai mai sai nuea mai sai pla mai sai gai {p}' },
     { id: 'nofishsauce', cat: 'spice', script: 'ไม่ใส่น้ำปลา{p}', latin: 'Mai sai nam pla {p}' },
     { id: 'nomeat', cat: 'spice', script: 'ไม่ใส่เนื้อสัตว์{p}', latin: 'Mai sai nuea sat {p}' },
     { id: 'nopork', cat: 'spice', script: 'ไม่ใส่หมู{p}', latin: 'Mai sai mu {p}' },
